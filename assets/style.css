@@ -41,7 +41,7 @@ a:hover {
     background-image: url("../images/pexels-jakubzerdzicki-18980770.jpg");
     background-repeat: no-repeat;
     background-size: cover;
-    border: 2px solid black;
+    /* border: 2px solid black; */
     height: 700px;
 }
 .text{
