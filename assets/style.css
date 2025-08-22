@@ -1,0 +1,73 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: cornsilk;
+}
+
+.navbar {
+    height: 75px;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    box-shadow: 1px 1px 15px 0px rgba(0, 0, 0, 0.32);
+}
+
+img {
+    height: 150px;
+}
+
+a {
+    margin: 20px;
+    text-decoration: none;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    /* border: 1px solid black; */
+    color: black;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+a:hover {
+    background-color: rgba(0, 0, 0, 0.747);
+    color: aliceblue;
+    transition: 1s;
+}
+.poster{
+    background-image: url("../images/pexels-jakubzerdzicki-18980770.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    border: 2px solid black;
+    height: 700px;
+}
+.text{
+    position: relative;
+    top: 80px;
+    width: fit-content;
+    font-size: 80px;
+    color: aliceblue;
+    margin: 40px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding: 50px;
+}
+.main{
+    margin: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    height: fit-content;
+    width: fit-content;
+}
+.container p{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding: 50px;
+    text-align: center;
+    font-weight: bolder;
+    font-size: 40px;
+}
